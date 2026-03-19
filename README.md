@@ -37,6 +37,13 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 - `chromium_dl_darwin`
 - `chromium_dl_linux`
 
+## GitHub Actions
+
+- 推送到 `main` 或提交 PR 时会自动构建
+- 推送标签（如 `v1.0.0`）时会自动创建 GitHub Release
+- Release 会附带 Windows、macOS、Linux 的构建产物
+- macOS 和 Linux 产物在打包前会自动添加执行权限
+
 ## 截图
 
 运行界面：
